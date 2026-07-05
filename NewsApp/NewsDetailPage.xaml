@@ -1,0 +1,25 @@
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="NewsApp.NewsDetailPage"
+             Title="News Details">
+
+    <ScrollView>
+        <VerticalStackLayout Padding="15" Spacing="15">
+
+            <Image x:Name="ArticleImage"
+                   HeightRequest="250"
+                   Aspect="AspectFill" />
+
+            <Label x:Name="TitleLabel"
+                   FontSize="24"
+                   FontAttributes="Bold"
+                   LineBreakMode="WordWrap" />
+
+            <Label x:Name="ContentLabel"
+                   FontSize="16"
+                   LineBreakMode="WordWrap" />
+
+        </VerticalStackLayout>
+    </ScrollView>
+
+</ContentPage>
